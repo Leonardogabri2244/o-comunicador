@@ -1,0 +1,180 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Aprenda a reconhecer golpes digitais e proteger suas informações.">
+    <title>O Comunicador | Segurança Digital</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <a href="#" class="logo">O<span>Comunicador</span></a>
+
+            <ul class="nav-links">
+                <li><a href="#golpes">Golpes</a></li>
+                <li><a href="#protecao">Proteção</a></li>
+                <li><a href="#ajuda">Ajuda</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <p class="tag">EDUCAÇÃO E DEFESA DIGITAL</p>
+
+                <h1>Na internet, <span>desconfie antes de clicar.</span></h1>
+
+                <p>
+                    Aprenda a reconhecer golpes digitais,
+                    proteger seus dados e navegar com mais segurança.
+                </p>
+
+                <a href="#golpes" class="btn">Aprender a se proteger</a>
+            </div>
+        </section>
+
+        <section id="golpes" class="section">
+            <h2>Conheça os golpes mais comuns</h2>
+            <p class="section-description">
+                Conhecimento é uma das melhores formas de prevenção.
+            </p>
+
+            <div class="cards">
+                <article class="card">
+                    <h3>Phishing</h3>
+                    <p>Mensagens falsas que tentam enganar você para obter senhas e dados pessoais.</p>
+                </article>
+
+                <article class="card">
+                    <h3>Falsas promoções</h3>
+                    <p>Ofertas tentadoras com links suspeitos que podem levar a páginas fraudulentas.</p>
+                </article>
+
+                <article class="card">
+                    <h3>Golpe no WhatsApp</h3>
+                    <p>Criminosos podem se passar por conhecidos para pedir dinheiro ou informações.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="protecao" class="section protection">
+            <h2>Como se proteger?</h2>
+            <ul>
+                <li>Não compartilhe senhas ou códigos de confirmação.</li>
+                <li>Confira o endereço dos sites antes de informar dados.</li>
+                <li>Desconfie de mensagens com urgência ou ameaças.</li>
+                <li>Ative a autenticação em dois fatores.</li>
+                <li>Confirme pedidos de dinheiro por outro canal.</li>
+            </ul>
+        </section>
+
+        
+<section id="ajuda" class="section help">
+    <h2>Foi vítima de um golpe?</h2>
+
+    <p class="section-description">
+        Não tenha vergonha de pedir ajuda. Agir rapidamente pode
+        ajudar a proteger suas contas e seus dados.
+    </p>
+
+    <div class="help-cards">
+
+        <article class="card">
+            <h3>1. Proteja suas contas</h3>
+            <p>
+                Interrompa o contato suspeito. Se compartilhou uma
+                senha, altere-a pelo aplicativo ou site oficial.
+            </p>
+        </article>
+
+        <article class="card">
+            <h3>2. Avise seu banco</h3>
+            <p>
+                Se houve movimentação financeira, entre em contato
+                imediatamente pelos canais oficiais do banco.
+            </p>
+        </article>
+
+        <article class="card">
+            <h3>3. Guarde as provas</h3>
+            <p>
+                Preserve mensagens, comprovantes, números,
+                e-mails e capturas de tela.
+            </p>
+        </article>
+
+        <article class="card">
+            <h3>4. Registre a ocorrência</h3>
+            <p>
+                Procure a Polícia Civil ou a delegacia virtual
+                oficial do seu estado para registrar um boletim
+                de ocorrência.
+            </p>
+        </article>
+
+    </div>
+
+    <div class="official-links">
+        <h3>Fontes oficiais e orientação</h3>
+
+        <a href="https://www.gov.br/mj/pt-br/acesso-a-informacao/acoes-e-programas/sofri-um-golpe-e-agora"
+           target="_blank" rel="noopener noreferrer">
+            Ministério da Justiça — Sofri um golpe, e agora?
+        </a>
+
+        <a href="https://www.bcb.gov.br/golpes"
+           target="_blank" rel="noopener noreferrer">
+            Banco Central — Orientações sobre golpes
+        </a>
+
+        <a href="https://www.gov.br/pf/pt-br/assuntos/combate-a-crimes-ciberneticos"
+           target="_blank" rel="noopener noreferrer">
+            Polícia Federal — Crimes cibernéticos
+        </a>
+    </div>
+
+    <p class="help-note">
+        Se você for menor de idade, procure também um adulto
+        de confiança para ajudar a tomar as providências.
+    </p>
+</section>
+
+
+
+<section id="quiz" class="section quiz">
+    <h2>Desafio de Segurança Digital</h2>
+
+    <p class="section-description">
+        Responda às três perguntas e teste seus conhecimentos.
+    </p>
+
+    <div class="quiz-box">
+        <p id="progresso">Pergunta 1 de 3</p>
+
+        <h3 id="pergunta" class="question"></h3>
+
+        <div id="alternativas" class="answers"></div>
+
+        <p id="resultado" aria-live="polite"></p>
+
+        <button id="proxima" class="btn" hidden>
+            Próxima pergunta
+        </button>
+    </div>
+</section>
+
+
+    </main>
+
+    <footer>
+        <p>O Comunicador — Projeto educacional de defesa digital.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
